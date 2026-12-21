@@ -92,12 +92,3 @@ Disallow: /
   bumps and arguments about which text applies to an old copy.
 - **Two files.** A license and this page. Nothing to keep in sync.
 - **Why LGPL.** Linking products keep their own license; the exclusion stays on the library.
-
-## Notes
-
-- **Source-available, not OSI-approved.** The Open Source Definition forbids
-  restrictions aimed at specific parties (OSD §5), so GitHub shows Other /
-  custom, and that is the correct label.
-- **Upstream code stays upstream.** Only apply this to work you own or may
-  relicense. Never strip MIT, Apache-2.0, BSD or GPL notices from dependencies
-  or forks.
